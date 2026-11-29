@@ -1,0 +1,36 @@
+@ProductsApi_HostAddress = https://localhost:7042
+
+GET {{ProductsApi_HostAddress}}/api/products
+Accept: application/json
+
+###
+
+GET {{ProductsApi_HostAddress}}/api/products/1
+Accept: application/json
+
+###
+
+POST {{ProductsApi_HostAddress}}/api/products
+Content-Type: application/json
+
+{
+  "name": "Mechanical Keyboard",
+  "price": 2499,
+  "stock": 15
+}
+
+###
+
+PUT {{ProductsApi_HostAddress}}/api/products/1
+Content-Type: application/json
+
+{
+  "id": 1,
+  "name": "Laptop",
+  "price": 52000,
+  "stock": 8
+}
+
+###
+
+DELETE {{ProductsApi_HostAddress}}/api/products/2
